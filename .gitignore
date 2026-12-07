@@ -1,0 +1,27 @@
+# Local tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+
+# Multisim projects, exports, screenshots, and course material
+*.[mM][sS][0-9][0-9]*
+*.xml
+*.csv
+*.raw
+*.log
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+*.pdf
+*.doc*
+*.ppt*
+*.zip
+*.7z
+*.bak
+* (Security copy)
+work/
+_work/
